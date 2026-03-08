@@ -12,3 +12,4 @@ insert into menu values(2,'rice','2024-06-01',2,50);
 insert into menu values(3,'dosa','2024-06-01',1,40);
 SELECT * FROM menu;
 SELECT food_name from menu;
+show tables;
